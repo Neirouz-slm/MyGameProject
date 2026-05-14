@@ -1,0 +1,14 @@
+Premiere ville infectee dans le film ?;Seoul;Paris;Londres;1
+Temps de mutation apres morsure ?;1 heure;12 secondes;5 mins;2
+Faiblesse des Zekes ?;Le feu;L'eau;Les gens malades;3
+Nom du heros principal ?;Rick;Gerry Lane;Joel;2
+Comment stopper la propagation ?;Camouflage;Armes;Murs;1
+Quel pays a construit le grand mur ?;USA;Russie;Israel;3
+Meilleur moyen de tuer un zombie ?;Jambes;Tete;Bras;2
+Qu'est-ce qui attire les zombies ?;Le bruit;La lumiere;L'odeur;1
+L'origine du virus est...?;Labo;Espace;Inconnue;3
+Comportement des zombies WWZ ?;Lents;Rapides;Dormeurs;2
+Ancien metier de Gerry Lane ?;Enqueteur ONU;Doctor;Pilote;1
+La zone la plus sure est...?;Foret;Tunnels;Sur des navires;3
+Comment Gerry voyage-t-il ?;Avion;Train;Bateau;1
+Quel est l'objectif final ?;Survivre;Trouver un vaccin;S'enfuir;2
